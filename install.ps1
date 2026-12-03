@@ -41,4 +41,4 @@ try { & $exe skill install } catch { Write-Warning "Could not install the Claude
 
 Write-Host ''
 Write-Host 'Next: cxtify login'
-Write-Host '      cd <project>; cxtify link <topic>'
+Write-Host '      cd <project>; cxtify link <your-username>/<topic>'

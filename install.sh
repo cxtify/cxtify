@@ -56,4 +56,4 @@ esac
 
 echo ""
 echo "Next: cxtify login"
-echo "      cd <project> && cxtify link <topic>"
+echo "      cd <project> && cxtify link <your-username>/<topic>"
